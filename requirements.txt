@@ -1,0 +1,16 @@
+numpy==1.26.4
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.9.0
+joblib==1.5.3
+matplotlib==3.9.1
+seaborn==0.13.2
+catboost==1.2.10
+xgboost==3.2.0
+shap==0.49.1
+tensorflow==2.15.1
+keras-tuner==1.4.7
+openpyxl==3.1.5
+palettable==3.3.3
+Pillow==12.3.0
+ipykernel==6.29.5

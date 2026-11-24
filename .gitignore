@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+catboost_info/
+
+# Temporary bootstrap and tuning files
+*checkpoint*
+oracle.json
+tuner*.json
+trial.json
+
+# Local notebook and editor state
+.jupyter/
+.idea/
+.vscode/
