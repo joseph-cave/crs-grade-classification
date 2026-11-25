@@ -1,0 +1,17 @@
+Term_ID,Term_Group,Term_Label,Reference_Label,Context_N,Context_Study_N,Context_Drug_N
+concentration_10fold,Concentration,10-fold concentration increase,No concentration change,,,
+analyte_IFNg_vs_IL6,Analyte,IFN-γ vs IL-6,IL-6,,,
+analyte_IL10_vs_IL6,Analyte,IL-10 vs IL-6,IL-6,,,
+analyte_TNFa_vs_IL6,Analyte,TNF-α vs IL-6,IL-6,,,
+context_CTX02_vs_CTX01,Observed joint context,Acute leukemia | CD33 x CD3 | IV | Fc-free fragment-based | Continuous or sustained delivery,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,99.0,1.0,1.0
+context_CTX03_vs_CTX01,Observed joint context,Solid tumor | KLK2 x CD3 | Unknown | Full-length IgG-like | Intermittent administration,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,86.0,1.0,1.0
+context_CTX04_vs_CTX01,Observed joint context,Myeloma | FcRH5 (FCRL5) x CD3 | IV | Full-length IgG-like | Intermittent administration,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,85.0,1.0,1.0
+context_CTX05_vs_CTX01,Observed joint context,Myeloid neoplasm | CD123 x CD3 | IV | Fc-free fragment-based | Continuous or sustained delivery,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,72.0,1.0,1.0
+context_CTX06_vs_CTX01,Observed joint context,Solid tumor | P-cadherin (CDH3) x CD3 | IV | Fc-fusion fragment-based | Intermittent administration,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,34.0,1.0,1.0
+context_CTX07_vs_CTX01,Observed joint context,Myeloma | BCMA x CD38 x CD3 | SC | Full-length IgG-like | Intermittent administration,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,25.0,1.0,1.0
+context_CTX08_vs_CTX01,Observed joint context,Immune cytopenia | CD19 x CD3 | SC | Fc-free fragment-based | Continuous or sustained delivery,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,12.0,1.0,1.0
+context_CTX09_vs_CTX01,Observed joint context,Myeloma | BCMA x CD3 | SC | Full-length IgG-like | Intermittent administration,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,6.0,2.0,1.0
+context_CTX10_vs_CTX01,Observed joint context,Autoimmune/immune-mediated disease | BCMA x CD3 | SC | Full-length IgG-like | Intermittent administration,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,5.0,2.0,1.0
+context_CTX11_vs_CTX01,Observed joint context,Solid tumor | P-cadherin (CDH3) x CD3 | SC | Fc-fusion fragment-based | Intermittent administration,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,4.0,1.0,1.0
+context_CTX12_vs_CTX01,Observed joint context,Solid tumor | PSMA x CD3 | IV | Full-length IgG-like | Continuous or sustained delivery,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,3.0,1.0,1.0
+context_CTX13_vs_CTX01,Observed joint context,Solid tumor | DLL3 x CD3 | IV | Fc-fusion fragment-based | Intermittent administration,Lymphoma | CD20 x CD3 | IV | Full-length IgG-like | Intermittent administration,2.0,2.0,1.0

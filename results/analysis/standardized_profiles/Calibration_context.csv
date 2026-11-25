@@ -1,0 +1,2 @@
+Model,N,Study_N,Prevalence,Mean_Predicted_Probability,ROC_AUC_Apparent,PR_AUC_Apparent,Log_Loss_Apparent,Brier_Apparent,Calibration_Intercept_Apparent,Calibration_Slope_Apparent,C,Solver,N_Iter,Caution
+Final trained logistic regression,605,16,0.35206611570247937,0.3520661439313786,0.8253269617706238,0.743157440581985,0.4797198943712668,0.1590197372693043,0.009017695391003583,1.0256465403744675,5.0,lbfgs,218,Apparent training calibration; not independent validation

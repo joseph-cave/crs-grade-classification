@@ -1,0 +1,12 @@
+fit,meta_C,meta_solver,meta_penalty,meta_tol,meta_max_iter,meta_n_iter,base_lr_C,base_lr_max_iter,base_lr_n_iter,converged
+outer fold 1,1.0,lbfgs,l2,1e-08,10000,24,5.0,10000,181,True
+outer fold 2,1.0,lbfgs,l2,1e-08,10000,30,5.0,10000,201,True
+outer fold 3,5.0,lbfgs,l2,1e-08,10000,34,5.0,10000,203,True
+outer fold 4,1.0,lbfgs,l2,1e-08,10000,32,5.0,10000,200,True
+outer fold 5,1.0,lbfgs,l2,1e-08,10000,25,5.0,10000,196,True
+outer fold 6,1.0,lbfgs,l2,1e-08,10000,29,5.0,10000,189,True
+outer fold 7,1.0,lbfgs,l2,1e-08,10000,29,5.0,10000,216,True
+outer fold 8,1.0,lbfgs,l2,1e-08,10000,33,5.0,10000,184,True
+outer fold 9,5.0,lbfgs,l2,1e-08,10000,37,5.0,10000,181,True
+outer fold 10,1.0,lbfgs,l2,1e-08,10000,26,5.0,10000,186,True
+final 605-row development fit,1.0,lbfgs,l2,1e-08,10000,29,5.0,10000,218,True

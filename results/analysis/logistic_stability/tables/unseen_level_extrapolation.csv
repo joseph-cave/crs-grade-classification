@@ -1,0 +1,13 @@
+Omitted_Study,Feature,Unseen_Level
+Garton_2025_ISB2001,Target,BCMA x CD38 x CD3
+Patent,Target,FcRH5 (FCRL5) x CD3
+Stein_2025,Target,KLK2 x CD3
+Stein_2025,Administration_Route,Unknown
+Jacobs,Disease_Phenotype,Myeloid neoplasm
+Jacobs,Target,CD123 x CD3
+Harding,Target,P-cadherin (CDH3) x CD3
+Ravandi,Disease_Phenotype,Acute leukemia
+Ravandi,Target,CD33 x CD3
+Wang_2026_ABO2203,Disease_Phenotype,Immune cytopenia
+Wang_2026_ABO2203,Target,CD19 x CD3
+Kauer_2020_CC1,Target,PSMA x CD3

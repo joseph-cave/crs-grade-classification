@@ -1,0 +1,17 @@
+Model,Model_Type,Status,Internal_Max_Absolute_Delta_vs_Saved,Threshold
+CatBoost,Traditional/stacking,LOADED_AND_SCORED,0.0,0.28971414418246594
+Decision Tree,Traditional/stacking,LOADED_AND_SCORED,0.0,0.21428571428571427
+Extra Trees,Traditional/stacking,LOADED_AND_SCORED,0.0,0.3814349312584536
+Gradient Boosting,Traditional/stacking,LOADED_AND_SCORED,0.0,0.3986905279324498
+Random Forest,Traditional/stacking,LOADED_AND_SCORED,0.0,0.42445340363439216
+XGBoost,Traditional/stacking,LOADED_AND_SCORED,4.364230304920724e-08,0.4652394652366638
+KNN,Traditional/stacking,LOADED_AND_SCORED,0.0,0.2857142857142857
+Radius Neighbors,Traditional/stacking,LOADED_AND_SCORED,0.0,0.2894736842105263
+SVC,Traditional/stacking,LOADED_AND_SCORED,0.0,0.2496342325740899
+LDA,Traditional/stacking,LOADED_AND_SCORED,0.0,0.39326500420789823
+QDA,Traditional/stacking,LOADED_AND_SCORED,0.0,0.35983986664200773
+Logistic Regression,Traditional/stacking,LOADED_AND_SCORED,0.0,0.27567578613971283
+Bernoulli NB,Traditional/stacking,LOADED_AND_SCORED,0.0,0.08030051733531669
+Gaussian NB,Traditional/stacking,LOADED_AND_SCORED,0.0,0.30292841110307767
+Stacking Ensemble,Traditional/stacking,LOADED_AND_SCORED,0.0,0.30951900596212273
+Neural Network,Keras neural network,LOADED_AND_SCORED,2.2728361470658598e-08,0.31493818759918213

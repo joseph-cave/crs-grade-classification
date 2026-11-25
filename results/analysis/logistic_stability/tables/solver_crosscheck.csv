@@ -1,0 +1,2 @@
+Primary_Solver,Secondary_Solver,Primary_Tolerance,Secondary_Tolerance,Max_Probability_Delta,Probability_Tolerance,Max_Decision_Delta,Max_Coefficient_Delta,Intercept_Delta,Max_Contrast_Delta,Contrast_Tolerance,Passed_Probability,Passed_Contrast,Passed,Primary_Iterations,Secondary_Iterations
+newton-cholesky,lbfgs,1e-08,1e-10,1.5795155952624818e-07,1e-06,8.661796828679513e-07,5.534920851091307e-07,1.7299484985633384e-06,6.411060138322711e-07,1e-06,True,True,True,5,33

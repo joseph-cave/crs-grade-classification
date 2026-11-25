@@ -1,0 +1,7 @@
+Curve order,Model,Role,Internal display rank,External display rank
+1,Stacking Ensemble,Stacking ensemble,1,1
+2,Logistic Regression,Frozen stacking constituent,2,4
+3,LDA,Frozen stacking constituent,3,6
+4,Extra Trees,Frozen stacking constituent,4,5
+5,SVC,Frozen stacking constituent,6,3
+6,CatBoost,Frozen stacking constituent,5,2

@@ -1,0 +1,17 @@
+Omitted_Study,Retained_N,Retained_Positive_N,Effective_Penalty,Stored_Penalty_Parameter,C,Solver,Tolerance,Max_Iterations,Iterations,Converged,Class_Weight,Encoded_Features
+Garton_2025_ISB2001,580,212,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Patent,520,191,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Stein_2025,519,208,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,4,True,None,31
+Jacobs,533,172,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Harding,567,192,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Patel_2022_Plamotamab,545,190,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Brouwer-Visser,493,179,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Ravandi,506,155,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Wang_2026_ABO2203,593,213,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Hoffmann_2025,603,213,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+WO2026037514A1_Teclistamab,602,213,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Wickel_2026,603,212,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Ikeuchi_2026_Tarlatamab,604,212,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Leonhardt_2026_Tarlatamab,604,212,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+PMDA_Elrexfio_2026,601,209,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
+Kauer_2020_CC1,602,212,l2,'deprecated',0.1,newton-cholesky,1e-08,10000,5,True,None,31
